@@ -1,5 +1,5 @@
 # Download Homer
-FROM bash:5.3 AS download-homer
+FROM bash:5.3@sha256:86e6fc84d9b6aee1501da6eeaf3b5c89b7c3dc2b57de12fa4c642d02f8b66fd1 AS download-homer
 
 RUN apk add --no-cache wget gzip unzip
 
